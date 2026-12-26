@@ -1,0 +1,384 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "witness_card_eq_12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_recurrence_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "two_scale_256_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_residue_sums_zero_m1_to_32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_antipodal_cancellation",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dyadic_65536_exact_zero_m1_to_32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "nondyadic_50000_below_1e3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "discrepancy_caps_verified",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mutants_break_noncorrelation",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "direct_indices_checked",
+      "note": "input_param:direct pattern-count indices checked",
+      "raw": "8192"
+    },
+    {
+      "key": "direct_recurrence_pairs",
+      "note": "input_param:direct even/odd recurrence test pairs",
+      "raw": "4096"
+    },
+    {
+      "key": "discrepancy_blocks",
+      "note": "input_param:number of mod-32 blocks scanned for lag-1 discrepancy",
+      "raw": "2048"
+    },
+    {
+      "key": "prefix_max_n",
+      "note": "input_param:maximum dyadic prefix length 32 * discrepancy_blocks",
+      "raw": "65536"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "control_comparison_rows": "Thue--Morse $\\{1\\}$ & $1$ & $1$ & $-1/3$ & $-1/3$ & $1/3$ & $-1/3$ \\\\\nRudin--Shapiro $\\{11\\}$ & $1$ & $2$ & $0$ & $0$ & $0$ & $0$ \\\\\nLength-5 core $1\\{0,1\\}^3 1$ & $8$ & $5$ & $0$ & $0$ & $0$ & $0$ \\\\\nWitness $\\mathcal{A}^*$ & $12$ & $6$ & $0$ & $0$ & $0$ & $0$ \\\\\n$\\mathcal{A}^* \\setminus \\{101001\\}$ & $11$ & $6$ & $-1/384$ & $3/128$ & $-19/768$ & $1/32$ \\\\\n$\\mathcal{A}^* \\cup \\{100001\\}$ & $13$ & $6$ & $-1/384$ & $13/512$ & $11/3072$ & $9/512$ \\\\",
+    "residue_limit_rows": "$0$ & $+1$ & $+1$ & $0$ & $16$ & $+1$ & $-1$ & $0$ \\\\\n$1$ & $+1$ & $0$ & $0$ & $17$ & $+1$ & $0$ & $0$ \\\\\n$2$ & $+1$ & $+1$ & $0$ & $18$ & $+1$ & $-1$ & $0$ \\\\\n$3$ & $+1$ & $0$ & $0$ & $19$ & $+1$ & $0$ & $0$ \\\\\n$4$ & $+1$ & $+1$ & $0$ & $20$ & $-1$ & $-1$ & $0$ \\\\\n$5$ & $+1$ & $0$ & $0$ & $21$ & $-1$ & $0$ & $0$ \\\\\n$6$ & $+1$ & $+1$ & $0$ & $22$ & $+1$ & $-1$ & $0$ \\\\\n$7$ & $+1$ & $0$ & $0$ & $23$ & $+1$ & $0$ & $0$ \\\\\n$8$ & $-1$ & $0$ & $+1$ & $24$ & $-1$ & $0$ & $-1$ \\\\\n$9$ & $-1$ & $+1$ & $0$ & $25$ & $-1$ & $-1$ & $0$ \\\\\n$10$ & $-1$ & $0$ & $0$ & $26$ & $-1$ & $0$ & $0$ \\\\\n$11$ & $-1$ & $0$ & $0$ & $27$ & $-1$ & $0$ & $0$ \\\\\n$12$ & $-1$ & $+1$ & $0$ & $28$ & $+1$ & $-1$ & $0$ \\\\\n$13$ & $-1$ & $0$ & $0$ & $29$ & $+1$ & $0$ & $0$ \\\\\n$14$ & $-1$ & $+1$ & $0$ & $30$ & $-1$ & $-1$ & $0$ \\\\\n$15$ & $-1$ & $0$ & $0$ & $31$ & $-1$ & $0$ & $0$ \\\\"
+  },
+  "values": {
+    "direct_indices_checked": {
+      "auxiliary": false,
+      "key": "direct_indices_checked",
+      "note": "input_param:direct pattern-count indices checked",
+      "ratio": null,
+      "raw": "8192",
+      "tex": "8192",
+      "word": "eight thousand one hundred ninety-two"
+    },
+    "direct_recurrence_pairs": {
+      "auxiliary": false,
+      "key": "direct_recurrence_pairs",
+      "note": "input_param:direct even/odd recurrence test pairs",
+      "ratio": null,
+      "raw": "4096",
+      "tex": "4096",
+      "word": "four thousand ninety-six"
+    },
+    "discrepancy_blocks": {
+      "auxiliary": false,
+      "key": "discrepancy_blocks",
+      "note": "input_param:number of mod-32 blocks scanned for lag-1 discrepancy",
+      "ratio": null,
+      "raw": "2048",
+      "tex": "2048",
+      "word": "two thousand forty-eight"
+    },
+    "emp_max_corr_1000": {
+      "auxiliary": false,
+      "key": "emp_max_corr_1000",
+      "note": "",
+      "ratio": null,
+      "raw": "0.038",
+      "tex": "0.038000",
+      "word": null
+    },
+    "emp_max_corr_10000": {
+      "auxiliary": false,
+      "key": "emp_max_corr_10000",
+      "note": "",
+      "ratio": null,
+      "raw": "0.0032",
+      "tex": "0.003200",
+      "word": null
+    },
+    "emp_max_corr_10000_lag": {
+      "auxiliary": false,
+      "key": "emp_max_corr_10000_lag",
+      "note": "",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "emp_max_corr_1000_lag": {
+      "auxiliary": false,
+      "key": "emp_max_corr_1000_lag",
+      "note": "",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "emp_max_corr_50000": {
+      "auxiliary": false,
+      "key": "emp_max_corr_50000",
+      "note": "",
+      "ratio": null,
+      "raw": "0.00072",
+      "tex": "0.000720",
+      "word": null
+    },
+    "emp_max_corr_50000_lag": {
+      "auxiliary": false,
+      "key": "emp_max_corr_50000_lag",
+      "note": "",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "emp_max_corr_65536": {
+      "auxiliary": false,
+      "key": "emp_max_corr_65536",
+      "note": "",
+      "ratio": null,
+      "raw": "0.0",
+      "tex": "0.000000",
+      "word": null
+    },
+    "eps_minus_count": {
+      "auxiliary": false,
+      "key": "eps_minus_count",
+      "note": "",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "eps_plus_count": {
+      "auxiliary": false,
+      "key": "eps_plus_count",
+      "note": "",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "flipped_residue_count": {
+      "auxiliary": false,
+      "key": "flipped_residue_count",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "lag1_minus_count": {
+      "auxiliary": false,
+      "key": "lag1_minus_count",
+      "note": "",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "lag1_plus_count": {
+      "auxiliary": false,
+      "key": "lag1_plus_count",
+      "note": "",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "lag1_zero_count": {
+      "auxiliary": false,
+      "key": "lag1_zero_count",
+      "note": "",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "mut_add_max_frac": {
+      "auxiliary": false,
+      "key": "mut_add_max_frac",
+      "note": "",
+      "ratio": null,
+      "raw": "13/512",
+      "tex": "13/512",
+      "word": null
+    },
+    "mut_drop_g1_dec": {
+      "auxiliary": false,
+      "key": "mut_drop_g1_dec",
+      "note": "",
+      "ratio": null,
+      "raw": "-0.0026041666666666665",
+      "tex": "-0.002604",
+      "word": null
+    },
+    "mut_drop_g1_frac": {
+      "auxiliary": false,
+      "key": "mut_drop_g1_frac",
+      "note": "",
+      "ratio": null,
+      "raw": "-1/384",
+      "tex": "-1/384",
+      "word": null
+    },
+    "mut_drop_max_frac": {
+      "auxiliary": false,
+      "key": "mut_drop_max_frac",
+      "note": "",
+      "ratio": null,
+      "raw": "1/16",
+      "tex": "1/16",
+      "word": null
+    },
+    "obs_err31_over_sqrt": {
+      "auxiliary": false,
+      "key": "obs_err31_over_sqrt",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "obs_err_lvl0": {
+      "auxiliary": false,
+      "key": "obs_err_lvl0",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "obs_err_lvl1": {
+      "auxiliary": false,
+      "key": "obs_err_lvl1",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "obs_err_lvl2": {
+      "auxiliary": false,
+      "key": "obs_err_lvl2",
+      "note": "",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "obs_err_lvl3": {
+      "auxiliary": false,
+      "key": "obs_err_lvl3",
+      "note": "",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "obs_err_lvl4": {
+      "auxiliary": false,
+      "key": "obs_err_lvl4",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "obs_err_lvl5": {
+      "auxiliary": false,
+      "key": "obs_err_lvl5",
+      "note": "",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "prefix_max_n": {
+      "auxiliary": false,
+      "key": "prefix_max_n",
+      "note": "input_param:maximum dyadic prefix length 32 * discrepancy_blocks",
+      "ratio": null,
+      "raw": "65536",
+      "tex": "65{,}536",
+      "word": "sixty-five thousand five hundred thirty-six"
+    },
+    "two_scale_checks": {
+      "auxiliary": false,
+      "key": "two_scale_checks",
+      "note": "",
+      "ratio": null,
+      "raw": "256",
+      "tex": "256",
+      "word": "two hundred fifty-six"
+    },
+    "witness_card": {
+      "auxiliary": false,
+      "key": "witness_card",
+      "note": "",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "witness_len5_count": {
+      "auxiliary": false,
+      "key": "witness_len5_count",
+      "note": "",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "witness_len6_count": {
+      "auxiliary": false,
+      "key": "witness_len6_count",
+      "note": "",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "witness_len6_missing": {
+      "auxiliary": false,
+      "key": "witness_len6_missing",
+      "note": "",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "witness_len6_total": {
+      "auxiliary": false,
+      "key": "witness_len6_total",
+      "note": "",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    }
+  }
+}
